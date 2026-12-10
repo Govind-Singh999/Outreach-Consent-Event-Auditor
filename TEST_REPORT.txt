@@ -1,0 +1,28 @@
+Actual local execution on Python 3.13.5
+test_bad_event (test_consent_audit.UtilityTests.test_bad_event) ... ok
+test_boolean_seq (test_consent_audit.UtilityTests.test_boolean_seq) ... ok
+test_channel (test_consent_audit.UtilityTests.test_channel) ... ok
+test_empty (test_consent_audit.UtilityTests.test_empty) ... ok
+test_invalid_id (test_consent_audit.UtilityTests.test_invalid_id) ... ok
+test_missing (test_consent_audit.UtilityTests.test_missing) ... ok
+test_out_of_order (test_consent_audit.UtilityTests.test_out_of_order) ... ok
+test_regrant (test_consent_audit.UtilityTests.test_regrant) ... ok
+test_subject (test_consent_audit.UtilityTests.test_subject) ... ok
+test_valid (test_consent_audit.UtilityTests.test_valid) ... ok
+test_withdraw (test_consent_audit.UtilityTests.test_withdraw) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.000s
+
+OK
+
+CLI command: python consent_audit.py examples/input.json
+Exit: 0
+{
+  "events": 4,
+  "sends": 2,
+  "unauthorized_send_sequences": [
+    4
+  ],
+  "active_consent_pairs": 0
+}

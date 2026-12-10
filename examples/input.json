@@ -1,0 +1,26 @@
+[
+  {
+    "seq": 1,
+    "subject": "subject-1",
+    "channel": "email",
+    "event": "grant"
+  },
+  {
+    "seq": 2,
+    "subject": "subject-1",
+    "channel": "email",
+    "event": "send"
+  },
+  {
+    "seq": 3,
+    "subject": "subject-1",
+    "channel": "email",
+    "event": "withdraw"
+  },
+  {
+    "seq": 4,
+    "subject": "subject-1",
+    "channel": "email",
+    "event": "send"
+  }
+]

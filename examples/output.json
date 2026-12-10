@@ -1,0 +1,8 @@
+{
+  "events": 4,
+  "sends": 2,
+  "unauthorized_send_sequences": [
+    4
+  ],
+  "active_consent_pairs": 0
+}
